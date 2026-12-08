@@ -1,20 +1,24 @@
+import githubIcon from "../assets/github.svg";
+import mailIcon from "../assets/mail.svg";
+import xIcon from "../assets/x.svg";
+import linkedInIcon from "../assets/linkedin.svg";
 const SOCIAL_LINKS = [
   {
     name: "GitHub",
     href: "https://github.com/pratyushsapkota",
-    icon: "/github.svg",
+    icon: githubIcon,
   },
   {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/pratyush-sapkota-bb152841b/",
-    icon: "/linkedin.svg",
+    icon: linkedInIcon,
   },
   {
     name: "Email",
     href: "mailto:pratyushsapkota@gmail.com",
-    icon: "/mail.svg",
+    icon: mailIcon,
   },
-  { name: "X", href: "https://x.com/Praatyuushhh", icon: "/x.svg" },
+  { name: "X", href: "https://x.com/Praatyuushhh", icon: xIcon },
 ];
 
 export default function SocialLinks() {

@@ -18,7 +18,7 @@ export default function Home() {
             <time className="mt-1 block">{blogMetadata.date}</time>
             <p className="my-3">{blogMetadata.description}</p>
             <a
-              href={`/${blogMetadata.slug}`}
+              href={`./${blogMetadata.slug}`}
               className="text-xs uppercase tracking-wider"
             >
               Read More
